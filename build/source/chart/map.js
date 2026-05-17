@@ -4208,7 +4208,7 @@ define('echarts/chart/map', [
         ];
     }
     function trim(str) {
-        return str.replace(/^\s\s*/, '').replace(/\s\s*$/, '');
+        return str.trim ? str.trim() : str.replace(/^\s+|\s+$/g, '');
     }
     function extendCommonAttributes(obj, xmlNode) {
         var color = xmlNode.getAttribute('fill');
